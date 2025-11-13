@@ -6,6 +6,7 @@ import { GalleryPreview } from "@/components/sections/GalleryPreview";
 import { AdvocacyPreview } from "@/components/sections/AdvocacyPreview";
 import { PartnershipPreview } from "@/components/sections/PartnershipPreview";
 import { DonationsPreview } from "@/components/sections/DonationsPreview";
+import { BlogPreview } from "@/components/sections/BlogPreview";
 import { ContactPreview } from "@/components/sections/ContactPreview";
 import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/layout/Footer";
@@ -21,6 +22,7 @@ const Index = () => {
       <AdvocacyPreview />
       <PartnershipPreview />
       <DonationsPreview />
+      <BlogPreview />
       <ContactPreview />
       <Footer />
     </div>
